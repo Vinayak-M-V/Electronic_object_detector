@@ -1,16 +1,49 @@
-# object_detector
+# 🔍 Electronic Components Detector App
 
-A new Flutter project.
+A **Flutter** mobile app that uses **TensorFlow Lite (TFLite)** to detect and classify electronic components like resistors, capacitors, transistors, and more — in real-time using your device’s camera.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Cross-platform support (Android & iOS)
+- Real-time object detection using the device camera
+- On-device ML inference with TensorFlow Lite
+- Lightweight and fast performance
+- Displays detected component name and confidence score
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📦 Tech Stack
+
+- **Flutter** – Frontend UI & camera integration
+- **TensorFlow / TFLite** – Model training and on-device inference
+- **Python** – Model training scripts and dataset handling
+
+---
+
+## 🧠 Model Overview
+
+The model is trained on a custom dataset of labeled images of common electronic components. It is then converted to TFLite format for optimized inference on mobile devices.
+
+### 🔍 Detected Components
+
+- Resistor  
+- Capacitor  
+- Transistor  
+- Diode  
+- Inductor  
+- IC (Integrated Circuit)  
+- ...and more
+
+---
+## ✅ Getting Started
+
+### Prerequisites
+
+- Flutter SDK installed
+- Android/iOS device or emulator
+- TFLite model and labels file
+
+
+
